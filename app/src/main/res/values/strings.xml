@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AtDown</string>
+    <string name="url_hint">Collez l\'adresse d\'une page web (http:// ou https://)</string>
+    <string name="btn_paste">Coller</string>
+    <string name="btn_analyze">Analyser</string>
+    <string name="btn_update_engine">MàJ yt-dlp</string>
+    <string name="btn_download">Télécharger</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="status_ready">Prêt. Entrez une URL et appuyez sur Analyser.</string>
+    <string name="empty_list">Aucune vidéo analysée pour le moment.</string>
+</resources>
